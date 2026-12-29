@@ -1,0 +1,62 @@
+Order_ID,Order_Date,Month_Year,Year,Company,Customer_Name,City,State,Category,Product_Name,Payment_Method,Order_Status,Quantity,Unit_Price_INR,Discount_Pct,Sales_Amount_INR,Cost_INR,Profit_INR,Rating
+YC-10123,02-01-2025,Jan-25,2025,Yash Company,Vikas Agarwal,Agra,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Net Banking,Delivered,3,499,0,1497,1017,480,5
+YC-10102,12-01-2025,Jan-25,2025,Yash Company,Manish Patel,Dehradun,Uttarakhand,Books & Stationery,Business Strategy Guide,Credit Card,Delivered,4,549,15,1867,1688,179,4.9
+YC-10084,01-02-2025,Feb-25,2025,Yash Company,Priya Singh,Delhi,Delhi,Books & Stationery,Business Strategy Guide,Cash on Delivery,Delivered,2,549,5,1043,699,344,4.3
+YC-10065,06-03-2025,Mar-25,2025,Yash Company,Kavya Patel,Jaipur,Rajasthan,Books & Stationery,Executive Pen Gift Set,Net Banking,Delivered,1,799,15,679,542,137,3.9
+YC-10089,17-03-2025,Mar-25,2025,Yash Company,Aditya Mishra,Lucknow,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Credit Card,Returned,3,799,15,2037,1516,0,
+YC-10108,10-04-2025,Apr-25,2025,Yash Company,Nitin Sharma,Chandigarh,Chandigarh,Books & Stationery,Hardcover Planner 2026,Net Banking,Delivered,3,499,20,1198,1017,181,4
+YC-10170,22-04-2025,Apr-25,2025,Yash Company,Sneha Singh,Agra,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,UPI,Delivered,3,499,10,1347,1053,294,4.9
+YC-10037,01-05-2025,May-25,2025,Yash Company,Aarav Verma,Chandigarh,Chandigarh,Books & Stationery,Executive Pen Gift Set,Credit Card,Returned,4,799,0,3196,2240,0,
+YC-10249,12-05-2025,May-25,2025,Yash Company,Aarav Agarwal,Amroha,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Net Banking,Delivered,1,799,0,799,507,292,3.3
+YC-10243,30-05-2025,May-25,2025,Yash Company,Ananya Sharma,Jaipur,Rajasthan,Books & Stationery,Data Analytics Handbook,Net Banking,Delivered,3,649,15,1655,1414,241,4.3
+YC-10250,04-06-2025,Jun-25,2025,Yash Company,Karan Singh,Jaipur,Rajasthan,Books & Stationery,Data Analytics Handbook,Cash on Delivery,Shipped,3,649,15,1655,1330,325,3.8
+YC-10082,01-07-2025,Jul-25,2025,Yash Company,Manish Gupta,Delhi,Delhi,Books & Stationery,Executive Pen Gift Set,Debit Card,Cancelled,1,799,15,679,503,0,
+YC-10154,08-07-2025,Jul-25,2025,Yash Company,Aditya Patel,Dehradun,Uttarakhand,Books & Stationery,Data Analytics Handbook,Net Banking,Returned,3,649,5,1850,1514,0,
+YC-10130,14-07-2025,Jul-25,2025,Yash Company,Manish Rastogi,Amroha,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Debit Card,Delivered,2,799,20,1278,1020,258,4.8
+YC-10019,17-07-2025,Jul-25,2025,Yash Company,Kavya Tiwari,Chandigarh,Chandigarh,Books & Stationery,Business Strategy Guide,Net Banking,Returned,1,549,15,467,380,0,
+YC-10169,21-07-2025,Jul-25,2025,Yash Company,Divya Mishra,Agra,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Cash on Delivery,Delivered,2,799,5,1518,1107,411,4
+YC-10113,31-07-2025,Jul-25,2025,Yash Company,Aarav Bansal,Lucknow,Uttar Pradesh,Books & Stationery,Business Strategy Guide,Credit Card,Delivered,4,549,20,1757,1409,348,3.8
+YC-10228,09-08-2025,Aug-25,2025,Yash Company,Meera Tiwari,Ghaziabad,Uttar Pradesh,Books & Stationery,Business Strategy Guide,Cash on Delivery,Returned,2,549,20,878,684,0,
+YC-10110,10-08-2025,Aug-25,2025,Yash Company,Sneha Bansal,Lucknow,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Debit Card,Delivered,1,649,15,552,458,94,4.8
+YC-10046,11-08-2025,Aug-25,2025,Yash Company,Vivaan Verma,Amroha,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Credit Card,Delivered,1,499,10,449,331,118,4.3
+YC-10054,19-08-2025,Aug-25,2025,Yash Company,Nitin Verma,Dehradun,Uttarakhand,Books & Stationery,Business Strategy Guide,UPI,Cancelled,4,549,15,1867,1624,0,
+YC-10208,25-08-2025,Aug-25,2025,Yash Company,Saurabh Chaudhary,Moradabad,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Debit Card,Delivered,3,499,15,1272,1119,153,3.4
+YC-10094,07-09-2025,Sep-25,2025,Yash Company,Neha Saxena,Agra,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Debit Card,Delivered,3,649,5,1850,1511,339,4
+YC-10063,22-09-2025,Sep-25,2025,Yash Company,Ananya Rastogi,Agra,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Cash on Delivery,Shipped,3,499,5,1422,964,458,3.3
+YC-10212,24-09-2025,Sep-25,2025,Yash Company,Divya Gupta,Jaipur,Rajasthan,Books & Stationery,Hardcover Planner 2026,UPI,Delivered,3,499,20,1198,1148,50,3.8
+YC-10124,01-10-2025,Oct-25,2025,Yash Company,Saurabh Singh,Jaipur,Rajasthan,Books & Stationery,Business Strategy Guide,UPI,Delivered,4,549,20,1757,1441,316,3.6
+YC-10026,04-12-2025,Dec-25,2025,Yash Company,Nitin Sharma,Moradabad,Uttar Pradesh,Books & Stationery,Business Strategy Guide,Net Banking,Delivered,2,549,20,878,761,117,3.2
+YC-10168,06-12-2025,Dec-25,2025,Yash Company,Karan Bansal,Chandigarh,Chandigarh,Books & Stationery,Executive Pen Gift Set,Credit Card,Shipped,4,799,10,2876,2070,806,4.8
+YC-10055,20-12-2025,Dec-25,2025,Yash Company,Ananya Bansal,Jaipur,Rajasthan,Books & Stationery,Data Analytics Handbook,UPI,Shipped,2,649,20,1038,933,105,3.6
+YC-10171,21-01-2026,Jan-26,2026,Yash Company,Nitin Saxena,Delhi,Delhi,Books & Stationery,Hardcover Planner 2026,Net Banking,Cancelled,1,499,10,449,323,0,
+YC-10145,23-01-2026,Jan-26,2026,Yash Company,Sneha Bansal,Lucknow,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Debit Card,Cancelled,2,649,5,1233,994,0,
+YC-10211,09-02-2026,Feb-26,2026,Yash Company,Ritu Yadav,Lucknow,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,UPI,Delivered,4,649,10,2336,1924,412,4
+YC-10069,11-02-2026,Feb-26,2026,Yash Company,Ritu Patel,Noida,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Debit Card,Shipped,1,499,20,399,363,36,3.6
+YC-10096,08-03-2026,Mar-26,2026,Yash Company,Vikas Yadav,Chandigarh,Chandigarh,Books & Stationery,Hardcover Planner 2026,UPI,Delivered,4,499,15,1697,1495,202,4.8
+YC-10095,17-03-2026,Mar-26,2026,Yash Company,Shruti Yadav,Agra,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Net Banking,Delivered,3,799,5,2277,1814,463,3.5
+YC-10144,01-04-2026,Apr-26,2026,Yash Company,Aarav Gupta,Amroha,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,UPI,Delivered,4,649,20,2077,1764,313,4.3
+YC-10025,04-04-2026,Apr-26,2026,Yash Company,Rohan Singh,Jaipur,Rajasthan,Books & Stationery,Hardcover Planner 2026,Cash on Delivery,Delivered,1,499,5,474,375,99,4.2
+YC-10003,11-04-2026,Apr-26,2026,Yash Company,Kavya Singh,Lucknow,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,UPI,Delivered,2,499,0,998,735,263,3.7
+YC-10064,13-04-2026,Apr-26,2026,Yash Company,Ritu Mishra,Amroha,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Cash on Delivery,Delivered,3,649,15,1655,1369,286,4.2
+YC-10015,14-04-2026,Apr-26,2026,Yash Company,Aarav Bansal,Delhi,Delhi,Books & Stationery,Executive Pen Gift Set,Cash on Delivery,Delivered,3,799,20,1918,1689,229,5
+YC-10237,20-04-2026,Apr-26,2026,Yash Company,Karan Singh,Lucknow,Uttar Pradesh,Books & Stationery,Business Strategy Guide,Cash on Delivery,Shipped,4,549,20,1757,1626,131,3.8
+YC-10050,26-04-2026,Apr-26,2026,Yash Company,Ananya Patel,Amroha,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,UPI,Delivered,1,649,5,617,433,184,4.5
+YC-10109,06-05-2026,May-26,2026,Yash Company,Shruti Jain,Jaipur,Rajasthan,Books & Stationery,Business Strategy Guide,Debit Card,Delivered,1,549,20,439,373,66,4
+YC-10007,11-05-2026,May-26,2026,Yash Company,Ananya Chaudhary,Moradabad,Uttar Pradesh,Books & Stationery,Business Strategy Guide,UPI,Delivered,3,549,5,1565,1066,499,3.5
+YC-10161,19-05-2026,May-26,2026,Yash Company,Neha Gupta,Moradabad,Uttar Pradesh,Books & Stationery,Business Strategy Guide,Cash on Delivery,Shipped,3,549,20,1318,1106,212,3.7
+YC-10210,19-05-2026,May-26,2026,Yash Company,Karan Singh,Agra,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Cash on Delivery,Delivered,4,499,15,1697,1243,454,4.5
+YC-10010,27-05-2026,May-26,2026,Yash Company,Pooja Mishra,Chandigarh,Chandigarh,Books & Stationery,Hardcover Planner 2026,Credit Card,Cancelled,4,499,15,1697,1263,0,
+YC-10220,10-06-2026,Jun-26,2026,Yash Company,Shruti Gupta,Dehradun,Uttarakhand,Books & Stationery,Executive Pen Gift Set,Credit Card,Delivered,4,799,5,3036,2059,977,3.3
+YC-10244,20-06-2026,Jun-26,2026,Yash Company,Vikas Bansal,Noida,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Debit Card,Delivered,2,649,0,1298,840,458,4.6
+YC-10157,26-06-2026,Jun-26,2026,Yash Company,Priya Sharma,Dehradun,Uttarakhand,Books & Stationery,Data Analytics Handbook,Credit Card,Returned,3,649,15,1655,1382,0,
+YC-10044,25-07-2026,Jul-26,2026,Yash Company,Shruti Singh,Ghaziabad,Uttar Pradesh,Books & Stationery,Hardcover Planner 2026,Debit Card,Delivered,3,499,5,1422,1011,411,3.7
+YC-10034,30-07-2026,Jul-26,2026,Yash Company,Rahul Yadav,Agra,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Cash on Delivery,Delivered,4,799,20,2557,2449,108,4
+YC-10056,03-08-2026,Aug-26,2026,Yash Company,Nitin Rastogi,Noida,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Debit Card,Delivered,2,799,5,1518,1037,481,3.6
+YC-10106,06-08-2026,Aug-26,2026,Yash Company,Nitin Saxena,Lucknow,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,Debit Card,Returned,3,799,20,1918,1833,0,
+YC-10114,21-08-2026,Aug-26,2026,Yash Company,Rohan Verma,Moradabad,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,UPI,Delivered,2,649,0,1298,947,351,4.7
+YC-10036,08-09-2026,Sep-26,2026,Yash Company,Karan Tiwari,Lucknow,Uttar Pradesh,Books & Stationery,Executive Pen Gift Set,UPI,Delivered,3,799,10,2157,1847,310,4
+YC-10216,12-09-2026,Sep-26,2026,Yash Company,Vivaan Rastogi,Amroha,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Credit Card,Delivered,2,649,0,1298,863,435,3.9
+YC-10017,19-10-2026,Oct-26,2026,Yash Company,Ritu Verma,Moradabad,Uttar Pradesh,Books & Stationery,Data Analytics Handbook,Credit Card,Shipped,1,649,15,552,451,101,3.2
+YC-10088,20-10-2026,Oct-26,2026,Yash Company,Neha Bansal,Delhi,Delhi,Books & Stationery,Hardcover Planner 2026,Debit Card,Delivered,3,499,20,1198,982,216,4.9
+YC-10175,29-10-2026,Oct-26,2026,Yash Company,Vikas Chaudhary,Jaipur,Rajasthan,Books & Stationery,Hardcover Planner 2026,Debit Card,Returned,2,499,10,898,746,0,
+YC-10223,01-12-2026,Dec-26,2026,Yash Company,Karan Verma,Chandigarh,Chandigarh,Books & Stationery,Executive Pen Gift Set,UPI,Returned,4,799,10,2876,1998,0,
